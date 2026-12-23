@@ -1,0 +1,2 @@
+panel,drug,n_isolates,n_resistant,prevalence,n_features,n_clusters,cutoff,cutoff_source
+PI,LPV,1443,721,0.49965349965349964,203,1121,3.0,Rhee2006
