@@ -74,9 +74,9 @@ sequences with mixtures *at major resistance positions* are excluded.
 
 | File in `data/raw/` | Gene | Positions | Isolates | Drugs | MD5 |
 |---|---|---|---|---|---|
-| `PI_DataSet.csv` | protease | 1–99 | 1 808 | FPV ATV IDV LPV NFV SQV TPV DRV | `9baf4583fcfeb09c4f4a230a1d73b6d5` |
-| `NRTI_DataSet.csv` | reverse transcriptase | 1–240 | 1 498 | 3TC ABC AZT D4T DDI TDF | `cf88d00b25abd0800e6ee931898e2e1a` |
-| `NNRTI_DataSet.csv` | reverse transcriptase | 1–240 | 1 765 | EFV NVP ETR RPV | `742bf34760b1e311f75e1b477c1e905b` |
+| `PI_DataSet.csv` | protease | 1–99 | 1 808 | FPV ATV IDV LPV NFV SQV TPV DRV | `c3693e2304f27459426656d10cc225e2` |
+| `NRTI_DataSet.csv` | reverse transcriptase | 1–240 | 1 498 | 3TC ABC AZT D4T DDI TDF | `45e10a254f5f4b59085b30e829697d08` |
+| `NNRTI_DataSet.csv` | reverse transcriptase | 1–240 | 1 765 | EFV NVP ETR RPV | `aac9d014cf2b1d66f586fcef92947451` |
 
 Together these give **23 413 isolate–drug pairs**. Per-drug sample sizes, class balance,
 feature counts and cluster counts: [`results/tables/table1_datasets.csv`](results/tables/table1_datasets.csv).
