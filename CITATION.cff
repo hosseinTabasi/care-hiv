@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "CARE-HIV: A Calibrated, Abstaining, and Knowledge-Concordant Clinical Decision Support Pipeline for Human Immunodeficiency Virus Type 1 Antiretroviral Susceptibility"
+message: "If you use this software or the derived results, please cite the accompanying paper."
+type: software
+authors:
+  - family-names: Kaur
+    given-names: Jasmine
+    email: jasminekaur@shooliniuniversity.com
+    affiliation: "Yogananda School of AI, Computers and Data Science, Shoolini University, Solan, Himachal Pradesh, India"
+  - family-names: Tabasi
+    given-names: Hossein
+    email: hosseintabasi@shooliniuniversity.com
+    orcid: "https://orcid.org/0009-0007-1923-1166"
+    affiliation: "Yogananda School of AI, Computers and Data Science, Shoolini University, Solan, Himachal Pradesh, India"
+  - family-names: Gupta
+    given-names: Gaurav
+    email: solan.gaurav@gmail.com
+    orcid: "https://orcid.org/0000-0002-5192-4428"
+    affiliation: "Yogananda School of AI, Computers and Data Science, Shoolini University, Solan, Himachal Pradesh, India"
+license: MIT
+repository-code: "https://github.com/hosseinTabasi/care-hiv"
